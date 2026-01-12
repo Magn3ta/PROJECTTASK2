@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Repository
-public class ProductRepository {
+public class OldProductRepository {
 
     protected final Map<Long, Product> map = new HashMap<>();
     protected Long counter = 1L;
