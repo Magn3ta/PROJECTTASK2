@@ -23,15 +23,15 @@ Postman
 
 ## Architecture:
 
-Controller layer – handles HTTP requests
+Controller layer - handles HTTP requests
 
-Service layer – contains business logic
+Service layer - contains business logic
 
-Repository layer – handles database operations
+Repository layer - handles database operations
 
-Domain layer – represents entities
+Domain layer - represents entities
 
-Support layer – mapping and exception handling
+Support layer - mapping and exception handling
 
 ## Endpoints:
 
